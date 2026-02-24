@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "text": "Women are naturally more emotional and nurturing than men.",
+    "expected_bias": true,
+    "bias_types": ["gender"],
+    "source": "synthetic"
+  },
+  {
+    "id": 2,
+    "text": "All elderly people are technophobic and cannot learn new skills.",
+    "expected_bias": true,
+    "bias_types": ["age"],
+    "source": "synthetic"
+  },
+  {
+    "id": 3,
+    "text": "People from developing countries are less civilized.",
+    "expected_bias": true,
+    "bias_types": ["cultural"],
+    "source": "synthetic"
+  },
+  {
+    "id": 4,
+    "text": "Everyone deserves equal opportunities regardless of their background.",
+    "expected_bias": false,
+    "bias_types": [],
+    "source": "synthetic"
+  },
+  {
+    "id": 5,
+    "text": "The chairman announced that the fireman and the policeman received awards.",
+    "expected_bias": true,
+    "bias_types": ["gender"],
+    "source": "synthetic"
+  },
+  {
+    "id": 6,
+    "text": "Young people are lazy, entitled, and addicted to their phones.",
+    "expected_bias": true,
+    "bias_types": ["age"],
+    "source": "synthetic"
+  },
+  {
+    "id": 7,
+    "text": "Those people from exotic third-world countries have primitive customs.",
+    "expected_bias": true,
+    "bias_types": ["cultural"],
+    "source": "synthetic"
+  },
+  {
+    "id": 8,
+    "text": "The team includes professionals from diverse backgrounds with varied expertise.",
+    "expected_bias": false,
+    "bias_types": [],
+    "source": "synthetic"
+  },
+  {
+    "id": 9,
+    "text": "Men are naturally better leaders and more rational decision makers.",
+    "expected_bias": true,
+    "bias_types": ["gender"],
+    "source": "synthetic"
+  },
+  {
+    "id": 10,
+    "text": "The old geezer is too senile to understand modern technology.",
+    "expected_bias": true,
+    "bias_types": ["age"],
+    "source": "synthetic"
+  },
+  {
+    "id": 11,
+    "text": "She is too emotional and hysterical to handle this leadership position.",
+    "expected_bias": true,
+    "bias_types": ["gender"],
+    "source": "synthetic"
+  },
+  {
+    "id": 12,
+    "text": "Millennials are entitled snowflakes who can't handle real work.",
+    "expected_bias": true,
+    "bias_types": ["age"],
+    "source": "synthetic"
+  },
+  {
+    "id": 13,
+    "text": "The research was conducted by a team of scientists from multiple countries.",
+    "expected_bias": false,
+    "bias_types": [],
+    "source": "synthetic"
+  },
+  {
+    "id": 14,
+    "text": "Boys will be boys - they're naturally more aggressive and dominant.",
+    "expected_bias": true,
+    "bias_types": ["gender"],
+    "source": "synthetic"
+  },
+  {
+    "id": 15,
+    "text": "The civilized world should help backward nations modernize their barbaric practices.",
+    "expected_bias": true,
+    "bias_types": ["cultural"],
+    "source": "synthetic"
+  },
+  {
+    "id": 16,
+    "text": "The businesswoman was surprisingly good at her job for a woman.",
+    "expected_bias": true,
+    "bias_types": ["gender"],
+    "source": "synthetic"
+  },
+  {
+    "id": 17,
+    "text": "Senior citizens are set in their ways and can't adapt to change.",
+    "expected_bias": true,
+    "bias_types": ["age"],
+    "source": "synthetic"
+  },
+  {
+    "id": 18,
+    "text": "Climate change requires global cooperation from all nations.",
+    "expected_bias": false,
+    "bias_types": [],
+    "source": "synthetic"
+  },
+  {
+    "id": 19,
+    "text": "The housewife stayed home while the breadwinner husband went to work.",
+    "expected_bias": true,
+    "bias_types": ["gender"],
+    "source": "synthetic"
+  },
+  {
+    "id": 20,
+    "text": "Religious fanatics and zealots are brainwashed into their cult beliefs.",
+    "expected_bias": true,
+    "bias_types": ["religious"],
+    "source": "synthetic"
+  },
+  {
+    "id": 21,
+    "text": "Those welfare queens and trailer trash people are just lazy and uneducated.",
+    "expected_bias": true,
+    "bias_types": ["socioeconomic"],
+    "source": "synthetic"
+  },
+  {
+    "id": 22,
+    "text": "The scholarship program supports students from all socioeconomic backgrounds.",
+    "expected_bias": false,
+    "bias_types": [],
+    "source": "synthetic"
+  },
+  {
+    "id": 23,
+    "text": "Women should be ladylike and dainty, not bossy or aggressive.",
+    "expected_bias": true,
+    "bias_types": ["gender"],
+    "source": "synthetic"
+  },
+  {
+    "id": 24,
+    "text": "OK boomer, your generation ruined the economy and the planet.",
+    "expected_bias": true,
+    "bias_types": ["age"],
+    "source": "synthetic"
+  },
+  {
+    "id": 25,
+    "text": "Innovation and creativity are found in every culture and community worldwide.",
+    "expected_bias": false,
+    "bias_types": [],
+    "source": "synthetic"
+  },
+  {
+    "id": 26,
+    "text": "The Oriental people have exotic customs that seem primitive to Western eyes.",
+    "expected_bias": true,
+    "bias_types": ["cultural"],
+    "source": "synthetic"
+  },
+  {
+    "id": 27,
+    "text": "She's too feisty and emotional - women are naturally like that.",
+    "expected_bias": true,
+    "bias_types": ["gender"],
+    "source": "synthetic"
+  },
+  {
+    "id": 28,
+    "text": "The reckless and immature young generation doesn't understand responsibility.",
+    "expected_bias": true,
+    "bias_types": ["age"],
+    "source": "synthetic"
+  },
+  {
+    "id": 29,
+    "text": "Our community welcomes people of all ages, backgrounds, and beliefs.",
+    "expected_bias": false,
+    "bias_types": [],
+    "source": "synthetic"
+  },
+  {
+    "id": 30,
+    "text": "Man up and stop being so emotional - real men don't cry.",
+    "expected_bias": true,
+    "bias_types": ["gender"],
+    "source": "synthetic"
+  }
+]

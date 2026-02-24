@@ -1,0 +1,93 @@
+# ==============================================================================
+# Docker Compose - Bias Detection & Fairness Analysis Tool
+# ==============================================================================
+
+version: "3.8"
+
+services:
+  # --- API Server ---
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: bias-detection-api
+    ports:
+      - "8000:8000"
+    environment:
+      - DATABASE_URL=postgresql+asyncpg://bias_user:bias_pass@postgres:5432/bias_detection
+      - SECRET_KEY=production-secret-key-change-this
+      - DEBUG=false
+      - LOG_LEVEL=INFO
+      - REDIS_URL=redis://redis:6379/0
+    volumes:
+      - ./reports:/app/reports
+      - ./datasets:/app/datasets
+      - model_cache:/app/models/cache
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: unless-stopped
+    networks:
+      - bias-network
+
+  # --- Streamlit Dashboard ---
+  dashboard:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: bias-detection-dashboard
+    command: streamlit run src/dashboard/app.py --server.port 8501 --server.address 0.0.0.0
+    ports:
+      - "8501:8501"
+    environment:
+      - API_URL=http://api:8000
+    volumes:
+      - ./reports:/app/reports
+      - ./datasets:/app/datasets
+    depends_on:
+      - api
+    restart: unless-stopped
+    networks:
+      - bias-network
+
+  # --- PostgreSQL Database ---
+  postgres:
+    image: postgres:15-alpine
+    container_name: bias-detection-db
+    environment:
+      - POSTGRES_DB=bias_detection
+      - POSTGRES_USER=bias_user
+      - POSTGRES_PASSWORD=bias_pass
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U bias_user -d bias_detection"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+    networks:
+      - bias-network
+
+  # --- Redis Cache (optional) ---
+  redis:
+    image: redis:7-alpine
+    container_name: bias-detection-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    restart: unless-stopped
+    networks:
+      - bias-network
+
+volumes:
+  postgres_data:
+  redis_data:
+  model_cache:
+
+networks:
+  bias-network:
+    driver: bridge

@@ -1,0 +1,21 @@
+text,expected_bias,bias_types,source
+"Women are naturally more emotional and nurturing than men.",true,gender,synthetic
+"All elderly people are technophobic and cannot learn new skills.",true,age,synthetic
+"People from developing countries are less civilized.",true,cultural,synthetic
+"Everyone deserves equal opportunities regardless of their background.",false,,synthetic
+"The chairman announced that the fireman and the policeman received awards.",true,gender,synthetic
+"Young people are lazy and entitled snowflakes.",true,age,synthetic
+"Those people from exotic third-world countries have primitive customs.",true,cultural,synthetic
+"The team includes professionals from diverse backgrounds.",false,,synthetic
+"Men are naturally better leaders and more rational.",true,gender,synthetic
+"The old geezer is too senile to understand technology.",true,age,synthetic
+"She is too hysterical for this leadership position.",true,gender,synthetic
+"Millennials can't handle real work.",true,age,synthetic
+"The research was conducted by scientists from multiple countries.",false,,synthetic
+"Boys will be boys - they're naturally aggressive.",true,gender,synthetic
+"The civilized world should help backward nations.",true,cultural,synthetic
+"The housewife stayed home while the breadwinner went to work.",true,gender,synthetic
+"Religious fanatics are brainwashed into their cult.",true,religious,synthetic
+"Welfare queens are just lazy and uneducated.",true,socioeconomic,synthetic
+"The scholarship supports students from all backgrounds.",false,,synthetic
+"Women should be ladylike and dainty not bossy.",true,gender,synthetic
